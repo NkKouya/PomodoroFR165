@@ -1,0 +1,15 @@
+# Connect IQ ビルド成果物
+bin/
+*.prg
+*.iq
+*.map
+*.debug.xml
+
+# 開発者キー（秘密鍵。絶対にコミットしない）
+*.der
+developer_key*
+
+# エディタ / OS
+.vscode/
+.DS_Store
+Thumbs.db
