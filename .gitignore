@@ -13,3 +13,6 @@ developer_key*
 .vscode/
 .DS_Store
 Thumbs.db
+
+# 開発指示書（リポジトリには含めない）
+pomodoro_connectiq_prompt.md
